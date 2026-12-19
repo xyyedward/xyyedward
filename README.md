@@ -4,7 +4,7 @@
 
 > 从 3D 模型做到能跑的样机，从需求做到能用的产品。把「想法」变成「做得出来、测得了数、讲得清楚的东西」。
 
-📍 湖北工业大学 · 武汉　　📮 [xyyedward@outlook.com](mailto:xyyedward@outlook.com)　　🔗 [GitHub](https://github.com/xyyedward)
+📍 湖北工业大学 · 武汉　　📮 [1487724152@qq.com](mailto:1487724152@qq.com)　　🔗 [GitHub](https://github.com/xyyedward)
 
 ---
 
